@@ -1,0 +1,11 @@
+package contas;
+
+public class TestaMetodo {
+	public static void main(String[] args) {
+		Conta contaGoverno = new Conta();
+		
+		contaGoverno.saldo = 100;
+		contaGoverno.deposita(50);
+		System.out.println(contaGoverno.saldo);
+	}
+}

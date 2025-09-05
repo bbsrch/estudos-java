@@ -1,0 +1,25 @@
+package contas;
+
+public class TestaReferencia {
+	public static void main(String[] args) {
+		Conta primeiraConta = new Conta();
+		primeiraConta.saldo = 300;
+		System.out.println("O saldo da primeira conta é: " + primeiraConta.saldo);
+		
+		Conta segundaConta = new Conta();
+		System.out.println("O saldo da segunda conta é: " + segundaConta.saldo);
+		
+		segundaConta.saldo += 100;
+		System.out.println("O saldo da segunda conta agora é: " + segundaConta.saldo);
+		System.out.println("O saldo da primeira conta agora é: " + primeiraConta.saldo);
+
+		if (primeiraConta == segundaConta) {
+			System.out.println("Elas são iguais.");
+		} else {
+			System.out.println("Elas são diferentes.");
+		}
+		
+		System.out.println(primeiraConta);
+		System.out.println(segundaConta);
+	}
+}

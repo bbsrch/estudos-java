@@ -1,0 +1,10 @@
+package variaveis;
+
+public class PontoFlutuante {
+	public static void main(String[] args) {
+		
+		double hora = 3.5;
+		double peso = 56.5;
+		System.out.println(hora);
+	}
+}

@@ -1,0 +1,15 @@
+package variaveis;
+
+public class TestandoCondicionais {
+	public static void main(String[] args) {
+		System.out.println("Testando condicionais");
+		int idade = 20;
+		int qtdPessoa = 1;
+		
+		if (idade >= 18 || qtdPessoa >= 2) {
+			System.out.println("Você pode comprar uma bebida.");
+		} else {
+			System.out.println("Você não pode comprar bebidas.");
+		}
+	}
+}

@@ -1,0 +1,11 @@
+package contas;
+
+// saldo, agência, número e titular
+public class Conta {
+	
+	//atributos:
+	double saldo;
+	short agencia = 6734;
+	int numero;
+	String titular;
+}

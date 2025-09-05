@@ -1,0 +1,15 @@
+package contas;
+
+import clientes.Cliente;
+
+public class TestaGetterESetter {
+
+	public static void main(String[] args) {
+		Conta conta = new Conta();
+		conta.setNumero(928930);
+		System.out.println(conta.getNumero());
+		
+		Cliente cliente = new Cliente();
+		conta.setTitular(cliente);
+	}
+}

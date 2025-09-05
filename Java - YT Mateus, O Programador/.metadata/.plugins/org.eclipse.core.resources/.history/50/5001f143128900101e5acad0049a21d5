@@ -1,0 +1,16 @@
+package clientes;
+
+import contas.Conta;
+
+public class TestaBanco {
+	
+	public static void main(String[] args) {
+		Cliente andre = new Cliente();
+		andre.nome = "André";
+		andre.cpf = "000.000.000-00";
+		andre.profissao = "Programador";
+		
+		Conta contaAndre = new Conta();
+		contaAndre.deposita(1000);
+	}
+}
